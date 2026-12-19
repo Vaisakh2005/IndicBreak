@@ -1,0 +1,58 @@
+[
+  {
+    "word_id": "S1w",
+    "digit_id": "S1d",
+    "word_prompt": "Oru bus ore vegathil onnara manikkoorkondu 90 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru bus ore vegathil 1.5 manikkoorkondu 90 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 60
+  },
+  {
+    "word_id": "S2w",
+    "digit_id": "S2d",
+    "word_prompt": "Oru bus ore vegathil onnara manikkoorkondu 135 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru bus ore vegathil 1.5 manikkoorkondu 135 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 90
+  },
+  {
+    "word_id": "S3w",
+    "digit_id": "S3d",
+    "word_prompt": "Oru bus ore vegathil randara manikkoorkondu 150 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru bus ore vegathil 2.5 manikkoorkondu 150 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 60
+  },
+  {
+    "word_id": "S4w",
+    "digit_id": "S4d",
+    "word_prompt": "Oru bus ore vegathil randara manikkoorkondu 200 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru bus ore vegathil 2.5 manikkoorkondu 200 km sancharikkunnu. Bussinte vegam manikkoorinu ethra km aanu?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 80
+  },
+  {
+    "word_id": "V1w",
+    "digit_id": "V1d",
+    "word_prompt": "Oru kuppiyil onnara litre vellam und. Priya 350 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru kuppiyil 1.5 litre vellam und. Priya 350 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 1150
+  },
+  {
+    "word_id": "V2w",
+    "digit_id": "V2d",
+    "word_prompt": "Oru kuppiyil onnara litre vellam und. Priya 600 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru kuppiyil 1.5 litre vellam und. Priya 600 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 900
+  },
+  {
+    "word_id": "V3w",
+    "digit_id": "V3d",
+    "word_prompt": "Oru kuppiyil randara litre vellam und. Priya 400 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru kuppiyil 2.5 litre vellam und. Priya 400 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 2100
+  },
+  {
+    "word_id": "V4w",
+    "digit_id": "V4d",
+    "word_prompt": "Oru kuppiyil randara litre vellam und. Priya 750 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "digit_prompt": "Oru kuppiyil 2.5 litre vellam und. Priya 750 ml kudichu. Ethra ml baakki?\n\nSolve it, then write the final numeric answer on the last line exactly as: ANSWER: <number>",
+    "expected": 1750
+  }
+]
